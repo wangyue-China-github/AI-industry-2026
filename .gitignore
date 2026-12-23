@@ -1,0 +1,5 @@
+.DS_Store
+
+# 本地工具产物
+.screenshots/
+.trae-html-share-packages/
