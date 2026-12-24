@@ -26,8 +26,10 @@
 
 ## 在线阅读
 
-- **交互式网页版**：https://wangyue-China-github.github.io/AI-industry-2026/
+- **交互式网页版（2026 年度大事记）**：https://wangyue-China-github.github.io/AI-industry-2026/
   含年度十大事件、数据视图（月度 × 类别分布、全年类别构成）、分月时间线、五大主线与趋势总结。
+- **AI 年度回顾 2023–2026**：https://wangyue-China-github.github.io/AI-industry-2026/dist/
+  用「造 AI / 用 AI」双视角和强、中、弱三层证据强度，复盘 2023–2026 四年；两个页面顶部可互相跳转。
 - **本地浏览**：直接打开 [`docs/index.html`](docs/index.html)（自包含，无外部依赖，可离线使用）。
 
 ## 内容导航
